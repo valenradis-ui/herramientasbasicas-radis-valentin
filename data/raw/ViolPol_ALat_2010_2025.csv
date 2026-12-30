@@ -1,0 +1,161 @@
+﻿country_name;year;v2smgovdom;v2x_libdem;v2caviol;v2smorgviol;v2smpolhate;v2exnamhos;v2exparhos;v2x_regime;democracia_lib;desinfo_gob;violencia_pol;viol_redes;odio_partidos
+Colombia;2010;-0,223;0,498;2,168;-1,197;-0,936;Juan Manuel Santos Calderón;Social Party of National Unity;2,0;0,498;0,223;2,168;1,197;0,936
+Colombia;2011;-0,009;0,539;1,897;-1,197;-1,24;Juan Manuel Santos Calderón;Social Party of National Unity;2,0;0,539;0,009;1,897;1,197;1,24
+Colombia;2012;-0,009;0,54;1,897;-1,197;-1,24;Juan Manuel Santos Calderón;Social Party of National Unity;2,0;0,54;0,009;1,897;1,197;1,24
+Colombia;2013;-0,009;0,537;1,897;-1,197;-1,24;Juan Manuel Santos Calderón;Social Party of National Unity;2,0;0,537;0,009;1,897;1,197;1,24
+Colombia;2014;-0,009;0,545;1,897;-1,197;-1,24;Juan Manuel Santos Calderón;Social Party of National Unity;2,0;0,545;0,009;1,897;1,197;1,24
+Colombia;2015;-0,009;0,551;1,689;-1,197;-1,24;Juan Manuel Santos Calderón;Social Party of National Unity;2,0;0,551;0,009;1,689;1,197;1,24
+Colombia;2016;-0,009;0,547;1,689;-1,197;-1,24;Juan Manuel Santos Calderón;Social Party of National Unity;2,0;0,547;0,009;1,689;1,197;1,24
+Colombia;2017;-0,009;0,548;1,439;-1,197;-1,24;Juan Manuel Santos Calderón;Social Party of National Unity;2,0;0,548;0,009;1,439;1,197;1,24
+Colombia;2018;-0,315;0,533;1,932;-1,31;-1,24;Iván Duque Márquez;Democratic Centre;2,0;0,533;0,315;1,932;1,31;1,24
+Colombia;2019;-1,484;0,511;1,932;-1,31;-1,24;Iván Duque Márquez;Democratic Centre;2,0;0,511;1,484;1,932;1,31;1,24
+Colombia;2020;-1,035;0,496;2,659;-1,76;-1,547;Iván Duque Márquez;Democratic Centre;2,0;0,496;1,035;2,659;1,76;1,547
+Colombia;2021;-1,217;0,499;2,621;-1,355;-1,605;Iván Duque Márquez;Democratic Centre;2,0;0,499;1,217;2,621;1,355;1,605
+Colombia;2022;-0,941;0,561;2,734;-1,355;-1,177;Gustavo Francisco Petro Urrego;Historic Pact for Colombia;2,0;0,561;0,941;2,734;1,355;1,177
+Colombia;2023;-1,205;0,57;1,89;-1,355;-1,379;Gustavo Francisco Petro Urrego;Historic Pact for Colombia;2,0;0,57;1,205;1,89;1,355;1,379
+Colombia;2024;-1,205;0,554;1,89;-0,345;-1,379;Gustavo Francisco Petro Urrego;Historic Pact for Colombia;2,0;0,554;1,205;1,89;0,345;1,379
+Colombia;2025;-1,494;0,555;2,006;-0,345;-2,152;Gustavo Francisco Petro Urrego;Historic Pact for Colombia;2,0;0,555;1,494;2,006;0,345;2,152
+Brazil;2010;1,397;0,776;-0,174;-0,643;0,884;Luiz Inácio Lula da Silva;Workers' Party;2,0;0,776;-1,397;-0,174;0,643;-0,884
+Brazil;2011;1,397;0,781;0,156;-0,643;0,884;Dilma Vana Rousseff;Workers' Party;2,0;0,781;-1,397;0,156;0,643;-0,884
+Brazil;2012;1,301;0,777;0,156;-0,643;0,884;Dilma Vana Rousseff;Workers' Party;2,0;0,777;-1,301;0,156;0,643;-0,884
+Brazil;2013;1,301;0,781;0,388;-0,799;0,884;Dilma Vana Rousseff;Workers' Party;2,0;0,781;-1,301;0,388;0,799;-0,884
+Brazil;2014;1,301;0,783;0,661;-0,799;0,788;Dilma Vana Rousseff;Workers' Party;2,0;0,783;-1,301;0,661;0,799;-0,788
+Brazil;2015;1,634;0,769;0,733;-0,799;0,592;Dilma Vana Rousseff;Workers' Party;2,0;0,769;-1,634;0,733;0,799;-0,592
+Brazil;2016;-0,226;0,653;1,034;-1,048;0,362;Michel Miguel Elias Temer Lulia;Brazilian Democratic Movement Party;2,0;0,653;0,226;1,034;1,048;-0,362
+Brazil;2017;-0,226;0,641;1,652;-1,048;-0,049;Michel Miguel Elias Temer Lulia;Brazilian Democratic Movement Party;2,0;0,641;0,226;1,652;1,048;0,049
+Brazil;2018;-1,009;0,608;2,212;-1,165;-0,71;Michel Miguel Elias Temer Lulia;Brazilian Democratic Movement Party;2,0;0,608;1,009;2,212;1,165;0,71
+Brazil;2019;-2,244;0,528;2,673;-1,582;-1,946;Jair Messias Bolsonaro;independent;2,0;0,528;2,244;2,673;1,582;1,946
+Brazil;2020;-2,521;0,534;2,857;-1,582;-2,385;Jair Messias Bolsonaro;independent;2,0;0,534;2,521;2,857;1,582;2,385
+Brazil;2021;-2,521;0,531;2,857;-1,582;-1,905;Jair Messias Bolsonaro;Liberal Party;2,0;0,531;2,521;2,857;1,582;1,905
+Brazil;2022;-3,023;0,54;2,649;-3,567;-1,223;Jair Messias Bolsonaro;Liberal Party;2,0;0,54;3,023;2,649;3,567;1,223
+Brazil;2023;1,645;0,695;1,932;-1,516;-0,227;Luiz Inácio Lula da Silva;Worker's Party;2,0;0,695;-1,645;1,932;1,516;0,227
+Brazil;2024;0,925;0,712;1,932;-1,516;-0,333;Luiz Inácio Lula da Silva;Worker's Party;2,0;0,712;-0,925;1,932;1,516;0,333
+Brazil;2025;1,882;0,704;1,932;-1,516;-0,177;Luiz Inácio Lula da Silva;Worker's Party;2,0;0,704;-1,882;1,932;1,516;0,177
+Bolivia;2010;0,179;0,4;-0,178;-0,385;1,231;Juan Evo Morales Ayma;Movement for Socialism;2,0;0,4;-0,179;-0,178;0,385;-1,231
+Bolivia;2011;0,127;0,398;-0,178;-0,385;1,231;Juan Evo Morales Ayma;Movement for Socialism;2,0;0,398;-0,127;-0,178;0,385;-1,231
+Bolivia;2012;0,127;0,391;-0,178;-0,385;1,231;Juan Evo Morales Ayma;Movement for Socialism;2,0;0,391;-0,127;-0,178;0,385;-1,231
+Bolivia;2013;0,127;0,396;-0,178;-0,385;1,231;Juan Evo Morales Ayma;Movement for Socialism;2,0;0,396;-0,127;-0,178;0,385;-1,231
+Bolivia;2014;-0,014;0,391;-0,178;-0,385;1,231;Juan Evo Morales Ayma;Movement for Socialism;2,0;0,391;0,014;-0,178;0,385;-1,231
+Bolivia;2015;-0,209;0,368;-0,178;-0,385;1,231;Juan Evo Morales Ayma;Movement for Socialism;2,0;0,368;0,209;-0,178;0,385;-1,231
+Bolivia;2016;-0,643;0,375;-0,003;-0,385;0,856;Juan Evo Morales Ayma;Movement for Socialism;2,0;0,375;0,643;-0,003;0,385;-0,856
+Bolivia;2017;-0,643;0,36;-0,193;-0,385;0,856;Juan Evo Morales Ayma;Movement for Socialism;2,0;0,36;0,643;-0,193;0,385;-0,856
+Bolivia;2018;-0,643;0,341;-0,193;-0,478;0,856;Juan Evo Morales Ayma;Movement for Socialism;2,0;0,341;0,643;-0,193;0,478;-0,856
+Bolivia;2019;-1,416;0,241;1,61;-1,513;0,074;Jeanine Áñez Chávez;Democrat Social Movement;1,0;0,241;1,416;1,61;1,513;-0,074
+Bolivia;2020;-0,878;0,209;1,461;-1,621;0,074;Luis Alberto Arce Catacora;Movement for Socialism;1,0;0,209;0,878;1,461;1,621;-0,074
+Bolivia;2021;-0,711;0,362;0,0;-1,556;0,221;Luis Alberto Arce Catacora;Movement for Socialism;2,0;0,362;0,711;0,0;1,556;-0,221
+Bolivia;2022;-0,847;0,338;0,407;-1,872;0,221;Luis Alberto Arce Catacora;Movement for Socialism;2,0;0,338;0,847;0,407;1,872;-0,221
+Bolivia;2023;-1,21;0,344;0,189;-1,601;0,126;Luis Alberto Arce Catacora;independent;2,0;0,344;1,21;0,189;1,601;-0,126
+Bolivia;2024;-1,063;0,31;0,662;-1,601;0,126;Luis Alberto Arce Catacora;independent;2,0;0,31;1,063;0,662;1,601;-0,126
+Bolivia;2025;-1,063;0,352;2,065;-0,66;0,126;Rodrigo Paz Pereira;Christian Democratic Party;2,0;0,352;1,063;2,065;0,66;-0,126
+Peru;2010;1,558;0,658;-1,494;1,125;1,93;Alan Gabriel Ludwig García Pérez;American Popular Revolutionary Alliance / Peruvian Aprista Party;2,0;0,658;-1,558;-1,494;-1,125;-1,93
+Peru;2011;1,558;0,67;-1,494;1,125;1,823;Ollanta Moisés Humala Tasso;Peruvian Nationalist Party;2,0;0,67;-1,558;-1,494;-1,125;-1,823
+Peru;2012;1,444;0,698;-1,525;1,125;1,823;Ollanta Moisés Humala Tasso;Peruvian Nationalist Party;2,0;0,698;-1,444;-1,525;-1,125;-1,823
+Peru;2013;1,444;0,689;-1,525;1,125;1,823;Ollanta Moisés Humala Tasso;Peruvian Nationalist Party;2,0;0,689;-1,444;-1,525;-1,125;-1,823
+Peru;2014;1,444;0,691;-1,525;1,125;1,823;Ollanta Moisés Humala Tasso;Peruvian Nationalist Party;2,0;0,691;-1,444;-1,525;-1,125;-1,823
+Peru;2015;1,444;0,688;-1,525;1,125;1,823;Ollanta Moisés Humala Tasso;Peruvian Nationalist Party;2,0;0,688;-1,444;-1,525;-1,125;-1,823
+Peru;2016;1,444;0,673;-1,444;0,239;1,729;Pedro Pablo Kuczynski Goddard;Peruvians for Change;2,0;0,673;-1,444;-1,444;-0,239;-1,729
+Peru;2017;1,444;0,677;-1,444;-0,084;1,729;Pedro Pablo Kuczynski Goddard;Peruvians for Change;2,0;0,677;-1,444;-1,444;0,084;-1,729
+Peru;2018;1,444;0,698;-1,493;-0,084;1,729;Martin Alberto Vizcarra Cornejo;Peruvians for Change;2,0;0,698;-1,444;-1,493;0,084;-1,729
+Peru;2019;1,444;0,694;-1,493;-0,084;1,729;Martin Alberto Vizcarra Cornejo;independent;2,0;0,694;-1,444;-1,493;0,084;-1,729
+Peru;2020;0,708;0,706;-0,927;-0,441;1,487;Francisco Sagasti;Purple Party;2,0;0,706;-0,708;-0,927;0,441;-1,487
+Peru;2021;0,197;0,66;-0,353;-0,441;0,413;José Pedro Castillo Terrones;Free Peru;2,0;0,66;-0,197;-0,353;0,441;-0,413
+Peru;2022;-0,238;0,621;0,596;-0,441;-0,144;Dina Ercilia Boluarte Zegarra;independent;2,0;0,621;0,238;0,596;0,441;0,144
+Peru;2023;-0,107;0,572;0,132;-0,441;0,862;Dina Ercilia Boluarte Zegarra;independent;2,0;0,572;0,107;0,132;0,441;-0,862
+Peru;2024;-0,107;0,501;-0,116;-0,441;1,221;Dina Ercilia Boluarte Zegarra;independent;2,0;0,501;0,107;-0,116;0,441;-1,221
+Peru;2025;-0,107;0,506;-0,089;-0,441;0,935;José Enrique Jerí Oré;We are Peru;2,0;0,506;0,107;-0,089;0,441;-0,935
+Argentina;2010;0,683;0,578;-1,163;-0,38;0,964;Cristina Fernández de Kirchner;Justicialist [Peronist] Party;2,0;0,578;-0,683;-1,163;0,38;-0,964
+Argentina;2011;0,683;0,573;-1,163;-0,38;0,964;Cristina Fernández de Kirchner;Justicialist [Peronist] Party;2,0;0,573;-0,683;-1,163;0,38;-0,964
+Argentina;2012;0,683;0,582;-1,163;-0,38;0,964;Cristina Fernández de Kirchner;Justicialist [Peronist] Party;2,0;0,582;-0,683;-1,163;0,38;-0,964
+Argentina;2013;0,683;0,588;-1,163;-0,38;0,964;Cristina Fernández de Kirchner;Justicialist [Peronist] Party;2,0;0,588;-0,683;-1,163;0,38;-0,964
+Argentina;2014;0,659;0,595;-1,163;-0,38;1,103;Cristina Fernández de Kirchner;Justicialist [Peronist] Party;2,0;0,595;-0,659;-1,163;0,38;-1,103
+Argentina;2015;0,502;0,59;-1,163;-0,38;1,014;Mauricio Macri;Republican Proposal;2,0;0,59;-0,502;-1,163;0,38;-1,014
+Argentina;2016;1,056;0,612;-1,163;-0,38;1,014;Mauricio Macri;Republican Proposal;2,0;0,612;-1,056;-1,163;0,38;-1,014
+Argentina;2017;1,056;0,609;-1,163;-0,38;1,014;Mauricio Macri;Republican Proposal;2,0;0,609;-1,056;-1,163;0,38;-1,014
+Argentina;2018;1,056;0,63;-1,163;-0,38;1,014;Mauricio Macri;Republican Proposal;2,0;0,63;-1,056;-1,163;0,38;-1,014
+Argentina;2019;1,504;0,618;-1,163;0,733;1,014;Alberto Fernández;Justicialist [Peronist] Party;2,0;0,618;-1,504;-1,163;-0,733;-1,014
+Argentina;2020;2,104;0,634;-1,163;0,733;1,014;Alberto Fernández;Justicialist [Peronist] Party;2,0;0,634;-2,104;-1,163;-0,733;-1,014
+Argentina;2021;1,479;0,639;-1,334;0,294;0,994;Alberto Fernández;Justicialist [Peronist] Party;2,0;0,639;-1,479;-1,334;-0,294;-0,994
+Argentina;2022;1,428;0,654;0,019;-0,145;0,862;Alberto Fernández;Justicialist [Peronist] Party;2,0;0,654;-1,428;0,019;0,145;-0,862
+Argentina;2023;1,357;0,695;-0,959;-0,638;0,62;Javier Gerardo Milei;Freedom Advances;2,0;0,695;-1,357;-0,959;0,638;-0,62
+Argentina;2024;0,761;0,558;-0,56;-0,058;-0,462;Javier Gerardo Milei;Freedom Advances;2,0;0,558;-0,761;-0,56;0,058;0,462
+Argentina;2025;0,593;0,524;-1,814;-0,645;-0,537;Javier Gerardo Milei;Freedom Advances;2,0;0,524;-0,593;-1,814;0,645;0,537
+Venezuela;2010;-1,38;0,154;1,359;-0,983;-2,19;Hugo Rafael Chávez Frías;United Socialist Party of Venezuela;1,0;0,154;1,38;1,359;0,983;2,19
+Venezuela;2011;-1,38;0,152;1,656;-0,983;-2,19;Hugo Rafael Chávez Frías;United Socialist Party of Venezuela;1,0;0,152;1,38;1,656;0,983;2,19
+Venezuela;2012;-1,38;0,145;1,856;-0,983;-2,19;Hugo Rafael Chávez Frías;United Socialist Party of Venezuela;1,0;0,145;1,38;1,856;0,983;2,19
+Venezuela;2013;-2,459;0,109;2,085;-1,206;-2,872;Nicolás Maduro;United Socialist Party of Venezuela;1,0;0,109;2,459;2,085;1,206;2,872
+Venezuela;2014;-2,648;0,102;2,286;-1,473;-2,872;Nicolás Maduro;United Socialist Party of Venezuela;1,0;0,102;2,648;2,286;1,473;2,872
+Venezuela;2015;-2,648;0,103;2,496;-1,221;-2,872;Nicolás Maduro;United Socialist Party of Venezuela;1,0;0,103;2,648;2,496;1,221;2,872
+Venezuela;2016;-2,96;0,118;2,812;-1,461;-2,872;Nicolás Maduro;United Socialist Party of Venezuela;1,0;0,118;2,96;2,812;1,461;2,872
+Venezuela;2017;-3,027;0,082;3,078;-1,807;-2,872;Nicolás Maduro;United Socialist Party of Venezuela;1,0;0,082;3,027;3,078;1,807;2,872
+Venezuela;2018;-2,979;0,061;2,959;-1,463;-2,872;Nicolás Maduro;United Socialist Party of Venezuela;1,0;0,061;2,979;2,959;1,463;2,872
+Venezuela;2019;-2,979;0,06;2,318;-1,463;-2,299;Nicolás Maduro;United Socialist Party of Venezuela;1,0;0,06;2,979;2,318;1,463;2,299
+Venezuela;2020;-3,262;0,056;1,678;-1,681;-1,922;Nicolás Maduro;United Socialist Party of Venezuela;1,0;0,056;3,262;1,678;1,681;1,922
+Venezuela;2021;-3,64;0,056;1,577;-1,13;-1,922;Nicolás Maduro;United Socialist Party of Venezuela;1,0;0,056;3,64;1,577;1,13;1,922
+Venezuela;2022;-3,189;0,054;1,532;-1,354;-1,922;Nicolás Maduro;United Socialist Party of Venezuela;1,0;0,054;3,189;1,532;1,354;1,922
+Venezuela;2023;-3,189;0,053;1,532;-1,066;-1,922;Nicolás Maduro;United Socialist Party of Venezuela;1,0;0,053;3,189;1,532;1,066;1,922
+Venezuela;2024;-3,189;0,046;2,541;-1,585;-1,922;Nicolás Maduro;United Socialist Party of Venezuela;1,0;0,046;3,189;2,541;1,585;1,922
+Venezuela;2025;-3,189;0,042;2,652;-1,585;-0,182;Nicolás Maduro;United Socialist Party of Venezuela;1,0;0,042;3,189;2,652;1,585;0,182
+Chile;2010;2,352;0,837;-0,952;0,056;2,323;Miguel Juan Sebastián Piñera Echenique;independent;3,0;0,837;-2,352;-0,952;-0,056;-2,323
+Chile;2011;2,352;0,839;-0,952;0,308;2,323;Miguel Juan Sebastián Piñera Echenique;independent;3,0;0,839;-2,352;-0,952;-0,308;-2,323
+Chile;2012;2,352;0,844;-0,952;0,308;2,323;Miguel Juan Sebastián Piñera Echenique;independent;3,0;0,844;-2,352;-0,952;-0,308;-2,323
+Chile;2013;2,352;0,846;-0,952;0,308;2,228;Miguel Juan Sebastián Piñera Echenique;independent;3,0;0,846;-2,352;-0,952;-0,308;-2,228
+Chile;2014;2,352;0,85;-0,952;0,308;2,228;Verónica Michelle Bachelet Jeria;Socialist Party of Chile;3,0;0,85;-2,352;-0,952;-0,308;-2,228
+Chile;2015;2,352;0,839;-0,952;0,308;2,228;Verónica Michelle Bachelet Jeria;Socialist Party of Chile;3,0;0,839;-2,352;-0,952;-0,308;-2,228
+Chile;2016;2,352;0,839;-0,952;0,308;2,228;Verónica Michelle Bachelet Jeria;Socialist Party of Chile;3,0;0,839;-2,352;-0,952;-0,308;-2,228
+Chile;2017;2,352;0,842;-0,952;0,308;2,075;Verónica Michelle Bachelet Jeria;Socialist Party of Chile;3,0;0,842;-2,352;-0,952;-0,308;-2,075
+Chile;2018;2,352;0,803;-0,952;0,308;1,961;Miguel Juan Sebastián Piñera Echenique;independent;3,0;0,803;-2,352;-0,952;-0,308;-1,961
+Chile;2019;0,655;0,761;0,807;-2,222;1,52;Miguel Juan Sebastián Piñera Echenique;independent;2,0;0,761;-0,655;0,807;2,222;-1,52
+Chile;2020;1,196;0,766;0,555;-0,713;0,63;Miguel Juan Sebastián Piñera Echenique;independent;2,0;0,766;-1,196;0,555;0,713;-0,63
+Chile;2021;1,377;0,777;0,421;-2,01;0,549;Miguel Juan Sebastián Piñera Echenique;independent;3,0;0,777;-1,377;0,421;2,01;-0,549
+Chile;2022;1,2;0,776;-0,102;-0,931;0,468;Gabriel Boric Font;Social Convergence;3,0;0,776;-1,2;-0,102;0,931;-0,468
+Chile;2023;0,924;0,779;-1,013;-1,437;-0,009;Gabriel Boric Font;Social Convergence;3,0;0,779;-0,924;-1,013;1,437;0,009
+Chile;2024;1,272;0,786;-0,947;-0,445;0,278;Gabriel Boric Font;Social Convergence;3,0;0,786;-1,272;-0,947;0,445;-0,278
+Chile;2025;0,952;0,781;-0,571;0,722;0,278;Gabriel Boric Font;Social Convergence;3,0;0,781;-0,952;-0,571;-0,722;-0,278
+Ecuador;2010;-0,769;0,309;0,023;0,231;-1,492;Rafael Vicente Correa Delgado;PAIS Alliance;2,0;0,309;0,769;0,023;-0,231;1,492
+Ecuador;2011;-0,726;0,304;-1,643;0,231;-1,309;Rafael Vicente Correa Delgado;PAIS Alliance;2,0;0,304;0,726;-1,643;-0,231;1,309
+Ecuador;2012;-0,726;0,306;-1,643;0,231;-1,309;Rafael Vicente Correa Delgado;PAIS Alliance;2,0;0,306;0,726;-1,643;-0,231;1,309
+Ecuador;2013;-0,726;0,265;-0,86;0,231;-1,309;Rafael Vicente Correa Delgado;PAIS Alliance;2,0;0,265;0,726;-0,86;-0,231;1,309
+Ecuador;2014;-0,726;0,262;-1,193;0,231;-1,309;Rafael Vicente Correa Delgado;PAIS Alliance;2,0;0,262;0,726;-1,193;-0,231;1,309
+Ecuador;2015;-0,726;0,263;-1,193;-0,377;-1,485;Rafael Vicente Correa Delgado;PAIS Alliance;2,0;0,263;0,726;-1,193;0,377;1,485
+Ecuador;2016;-0,77;0,264;-1,441;0,245;-1,316;Rafael Vicente Correa Delgado;PAIS Alliance;2,0;0,264;0,77;-1,441;-0,245;1,316
+Ecuador;2017;-0,323;0,338;-1,441;0,245;-0,791;Lenín Boltaire Moreno Garcés;PAIS Alliance;2,0;0,338;0,323;-1,441;-0,245;0,791
+Ecuador;2018;-0,217;0,458;-1,426;0,245;-0,05;Lenín Boltaire Moreno Garcés;PAIS Alliance;2,0;0,458;0,217;-1,426;-0,245;0,05
+Ecuador;2019;-0,217;0,446;-0,31;-1,537;0,019;Lenín Boltaire Moreno Garcés;PAIS Alliance;2,0;0,446;0,217;-0,31;1,537;-0,019
+Ecuador;2020;-0,217;0,481;-1,452;-0,837;0,036;Lenín Boltaire Moreno Garcés;PAIS Alliance;2,0;0,481;0,217;-1,452;0,837;-0,036
+Ecuador;2021;-0,217;0,454;-0,562;-0,837;0,036;Guillermo Alberto Santiago Lasso Mendoza;Grow, Creating Opportunities Movement;2,0;0,454;0,217;-0,562;0,837;-0,036
+Ecuador;2022;-0,217;0,504;-0,477;-0,837;0,036;Guillermo Alberto Santiago Lasso Mendoza;Grow, Creating Opportunities Movement;2,0;0,504;0,217;-0,477;0,837;-0,036
+Ecuador;2023;-0,217;0,463;0,52;-0,837;0,036;Daniel Noboa;National Democratic Action;2,0;0,463;0,217;0,52;0,837;-0,036
+Ecuador;2024;-0,732;0,443;1,066;-0,837;0,036;Daniel Noboa;National Democratic Action;2,0;0,443;0,732;1,066;0,837;-0,036
+Ecuador;2025;-0,154;0,386;1,066;-0,837;0,036;Daniel Noboa;National Democratic Action;2,0;0,386;0,154;1,066;0,837;-0,036
+Uruguay;2010;2,271;0,847;-2,843;1,239;2,39;José Alberto Mujica Cordano;Broad Front / Progressive Encounter;3,0;0,847;-2,271;-2,843;-1,239;-2,39
+Uruguay;2011;2,271;0,847;-2,843;1,239;2,39;José Alberto Mujica Cordano;Broad Front / Progressive Encounter;3,0;0,847;-2,271;-2,843;-1,239;-2,39
+Uruguay;2012;2,271;0,847;-2,843;0,827;2,39;José Alberto Mujica Cordano;Broad Front / Progressive Encounter;3,0;0,847;-2,271;-2,843;-0,827;-2,39
+Uruguay;2013;2,271;0,843;-2,843;0,827;2,39;José Alberto Mujica Cordano;Broad Front / Progressive Encounter;3,0;0,843;-2,271;-2,843;-0,827;-2,39
+Uruguay;2014;2,271;0,843;-2,843;0,827;2,39;José Alberto Mujica Cordano;Broad Front / Progressive Encounter;3,0;0,843;-2,271;-2,843;-0,827;-2,39
+Uruguay;2015;2,271;0,832;-2,843;0,827;2,39;Tabaré Ramón Vázquez Rosas;Broad Front / Progressive Encounter;3,0;0,832;-2,271;-2,843;-0,827;-2,39
+Uruguay;2016;2,271;0,832;-2,843;0,827;2,39;Tabaré Ramón Vázquez Rosas;Broad Front / Progressive Encounter;3,0;0,832;-2,271;-2,843;-0,827;-2,39
+Uruguay;2017;2,271;0,828;-2,843;0,827;2,39;Tabaré Ramón Vázquez Rosas;Broad Front / Progressive Encounter;3,0;0,828;-2,271;-2,843;-0,827;-2,39
+Uruguay;2018;2,271;0,836;-2,843;0,827;2,39;Tabaré Ramón Vázquez Rosas;Broad Front / Progressive Encounter;3,0;0,836;-2,271;-2,843;-0,827;-2,39
+Uruguay;2019;2,271;0,836;-2,843;0,827;2,001;Tabaré Ramón Vázquez Rosas;Broad Front / Progressive Encounter;3,0;0,836;-2,271;-2,843;-0,827;-2,001
+Uruguay;2020;1,947;0,808;-3,304;0,827;2,001;Luis Lacalle Pou;National Party;3,0;0,808;-1,947;-3,304;-0,827;-2,001
+Uruguay;2021;1,947;0,789;-3,304;0,856;2,569;Luis Lacalle Pou;National Party;3,0;0,789;-1,947;-3,304;-0,856;-2,569
+Uruguay;2022;1,947;0,747;-2,825;1,283;2,207;Luis Lacalle Pou;National Party;3,0;0,747;-1,947;-2,825;-1,283;-2,207
+Uruguay;2023;2,093;0,756;-3,126;1,598;2,207;Luis Lacalle Pou;National Party;3,0;0,756;-2,093;-3,126;-1,598;-2,207
+Uruguay;2024;2,522;0,768;-3,126;2,223;2,219;Luis Lacalle Pou;National Party;3,0;0,768;-2,522;-3,126;-2,223;-2,219
+Uruguay;2025;2,003;0,79;-3,126;2,223;1,3;Yamandú Ramón Antonio Orsi Martínez;Broad Front / Progressive Encounter;3,0;0,79;-2,003;-3,126;-2,223;-1,3
+Paraguay;2010;0,676;0,509;-0,394;0,023;-0,717;Fernando Armindo Lugo Méndez;Christian Democratic Party;2,0;0,509;-0,676;-0,394;-0,023;0,717
+Paraguay;2011;0,676;0,503;-0,394;0,023;-0,717;Fernando Armindo Lugo Méndez;Christian Democratic Party;2,0;0,503;-0,676;-0,394;-0,023;0,717
+Paraguay;2012;0,213;0,48;-0,394;0,023;-0,717;Luis Federico Franco Gómez;Authentic Radical Liberal Party;2,0;0,48;-0,213;-0,394;-0,023;0,717
+Paraguay;2013;0,031;0,407;-0,394;0,023;-0,717;Horacio Manuel Cartes Jara;National Republican Association – Colorado Party;2,0;0,407;-0,031;-0,394;-0,023;0,717
+Paraguay;2014;0,031;0,414;-0,394;0,023;-0,717;Horacio Manuel Cartes Jara;National Republican Association – Colorado Party;2,0;0,414;-0,031;-0,394;-0,023;0,717
+Paraguay;2015;0,031;0,416;-0,394;0,023;-0,717;Horacio Manuel Cartes Jara;National Republican Association – Colorado Party;2,0;0,416;-0,031;-0,394;-0,023;0,717
+Paraguay;2016;0,031;0,414;-0,394;0,023;-0,717;Horacio Manuel Cartes Jara;National Republican Association – Colorado Party;2,0;0,414;-0,031;-0,394;-0,023;0,717
+Paraguay;2017;0,031;0,418;-0,394;0,023;-0,717;Horacio Manuel Cartes Jara;National Republican Association – Colorado Party;2,0;0,418;-0,031;-0,394;-0,023;0,717
+Paraguay;2018;0,031;0,417;-0,394;0,023;-0,717;Mario Abdo Benítez;National Republican Association – Colorado Party;2,0;0,417;-0,031;-0,394;-0,023;0,717
+Paraguay;2019;0,201;0,42;-0,394;0,354;-0,573;Mario Abdo Benítez;National Republican Association – Colorado Party;2,0;0,42;-0,201;-0,394;-0,354;0,573
+Paraguay;2020;0,046;0,42;-0,394;0,354;-0,732;Mario Abdo Benítez;National Republican Association – Colorado Party;2,0;0,42;-0,046;-0,394;-0,354;0,732
+Paraguay;2021;0,204;0,427;-0,319;0,354;-0,732;Mario Abdo Benítez;National Republican Association – Colorado Party;2,0;0,427;-0,204;-0,319;-0,354;0,732
+Paraguay;2022;0,414;0,43;-0,319;0,354;-0,732;Mario Abdo Benítez;National Republican Association – Colorado Party;2,0;0,43;-0,414;-0,319;-0,354;0,732
+Paraguay;2023;0,232;0,42;-0,319;0,354;-0,732;Santiago Peña Palacios;National Republican Association – Colorado Party;2,0;0,42;-0,232;-0,319;-0,354;0,732
+Paraguay;2024;0,232;0,39;-0,319;0,741;-0,732;Santiago Peña Palacios;National Republican Association – Colorado Party;2,0;0,39;-0,232;-0,319;-0,741;0,732
+Paraguay;2025;0,055;0,376;-0,319;0,741;-0,732;Santiago Peña Palacios;National Republican Association – Colorado Party;2,0;0,376;-0,055;-0,319;-0,741;0,732
