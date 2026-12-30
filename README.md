@@ -1,7 +1,8 @@
 # Desinformación gubernamental, violencia y democracia en América del Sur (2010–2025)
 
 * **Autor:** Valentín Radis · Lic. en Ciencia Política y Gobierno · Universidad Nacional de Lanús
-* **Curso:** Herramientas básicas para el Análisis de Datos · Universidad Tecnológica Nacional ·Centro de E-Learning **Cohorte:** 2026
+* **Curso:** Herramientas básicas para el Análisis de Datos · Universidad Tecnológica Nacional ·Centro de E-Learning
+* **Cohorte:** 186376
 
 ## Objetivo
 
